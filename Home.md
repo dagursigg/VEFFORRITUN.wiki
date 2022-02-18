@@ -30,6 +30,7 @@ Myndir:
 Lög þeirra:
 Ætla reyna gera svona Chart eða eitthvað þannig líkt til þess að sýna vinsælustu lög þeirra og hafa link á hvert og eitt nafn
 Ætla einnig að sýna mín uppáhalds lög frá þeim og uppáhalds album.
+
 ---
 Dagur Sigurðsson, Vorönn Tækniskólinn 2022, VEFÞ2HV05BU.
 
